@@ -5,7 +5,7 @@ Quick bit has two parts:
 1. **Quick bit, the fastest bit write.** A compiled C core benchmarks different software ways of writing bits on this machine. Every result is checked by reading the bits back. The method that wins on cache-sized writes becomes the write path for the cache.
 2. **A recovery cache for AI work.** It stores every attempt and partial result while an AI tries to do a task. The normal path is a fast lookup. If the AI can't quite finish, a system bot goes through the whole cache, reuses the best partial progress, and keeps trying more slowly until the task is finished or a budget runs out.
 
-Everything here is local. Nothing is published.
+Quick bit runs locally. It needs no API key, network, or paid model.
 
 ## Honest limits
 
