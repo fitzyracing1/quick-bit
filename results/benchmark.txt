@@ -1,0 +1,72 @@
+CPU: Intel(R) Xeon(R) Processor  (AVX2: True, AVX-512F: True)
+
+== cache_record_4KiB: 4,096 bytes = 32,768 bits, median of 31 runs
+  method                    bits/s (median)       ns/bit  verified
+  bit_rmw_1bit                 0.814 Gbit/s      1.22925  True
+  word64_packed              167.196 Gbit/s   0.00598099  True
+  avx2_256bit                481.565 Gbit/s   0.00207656  True
+  avx512_512bit              607.282 Gbit/s   0.00164668  True
+  avx2_nontemporal            32.898 Gbit/s     0.030397  True
+  avx512_nontemporal          28.126 Gbit/s    0.0355538  True
+  libc_memcpy                537.166 Gbit/s   0.00186162  True
+  rep_movsb                  564.644 Gbit/s   0.00177103  True
+  pack_unpacked_bits           4.235 Gbit/s     0.236115  True
+  fastest: avx512_512bit (607.282 Gbit/s)
+
+== L1_64KiB: 65,536 bytes = 524,288 bits, median of 31 runs
+  method                    bits/s (median)       ns/bit  verified
+  bit_rmw_1bit                 0.814 Gbit/s      1.22913  True
+  word64_packed              140.220 Gbit/s   0.00713163  True
+  avx2_256bit                222.438 Gbit/s   0.00449563  True
+  avx512_512bit              237.450 Gbit/s   0.00421141  True
+  avx2_nontemporal            60.794 Gbit/s     0.016449  True
+  avx512_nontemporal          62.326 Gbit/s    0.0160446  True
+  libc_memcpy                234.373 Gbit/s    0.0042667  True
+  rep_movsb                  234.893 Gbit/s   0.00425726  True
+  pack_unpacked_bits           4.259 Gbit/s     0.234781  True
+  fastest: avx512_512bit (237.450 Gbit/s)
+
+== L2_256KiB: 262,144 bytes = 2,097,152 bits, median of 15 runs
+  method                    bits/s (median)       ns/bit  verified
+  bit_rmw_1bit                 0.808 Gbit/s       1.2369  True
+  word64_packed              197.919 Gbit/s   0.00505257  True
+  avx2_256bit                297.510 Gbit/s   0.00336123  True
+  avx512_512bit              303.143 Gbit/s   0.00329878  True
+  avx2_nontemporal            65.263 Gbit/s    0.0153227  True
+  avx512_nontemporal          65.952 Gbit/s    0.0151625  True
+  libc_memcpy                309.680 Gbit/s   0.00322914  True
+  rep_movsb                  307.907 Gbit/s   0.00324774  True
+  pack_unpacked_bits           4.179 Gbit/s     0.239316  True
+  fastest: libc_memcpy (309.680 Gbit/s)
+
+== L3_64MiB: 67,108,864 bytes = 536,870,912 bits, median of 7 runs
+  method                    bits/s (median)       ns/bit  verified
+  bit_rmw_1bit                 0.773 Gbit/s      1.29286  True
+  word64_packed              111.301 Gbit/s   0.00898462  True
+  avx2_256bit                112.860 Gbit/s   0.00886057  True
+  avx512_512bit              113.142 Gbit/s   0.00883842  True
+  avx2_nontemporal           129.260 Gbit/s   0.00773632  True
+  avx512_nontemporal         119.878 Gbit/s   0.00834182  True
+  libc_memcpy                113.252 Gbit/s   0.00882984  True
+  rep_movsb                  111.976 Gbit/s   0.00893046  True
+  pack_unpacked_bits           3.626 Gbit/s     0.275814  True
+  fastest: avx2_nontemporal (129.260 Gbit/s)
+
+== DRAM_512MiB: 536,870,912 bytes = 4,294,967,296 bits, median of 7 runs
+  method                    bits/s (median)       ns/bit  verified
+  bit_rmw_1bit                 0.773 Gbit/s      1.29286  True
+  word64_packed               51.234 Gbit/s    0.0195181  True
+  avx2_256bit                 65.803 Gbit/s    0.0151969  True
+  avx512_512bit               67.841 Gbit/s    0.0147403  True
+  avx2_nontemporal            84.337 Gbit/s    0.0118572  True
+  avx512_nontemporal          87.275 Gbit/s    0.0114581  True
+  libc_memcpy                 91.935 Gbit/s    0.0108772  True
+  rep_movsb                   62.647 Gbit/s    0.0159624  True
+  pack_unpacked_bits           3.698 Gbit/s     0.270402  True
+  fastest: libc_memcpy (91.935 Gbit/s)
+
+Single random bit RMW in L1: 0.945 ns per bit write
+Random 64-bit word store in L1: 0.635 ns per store (0.0099 ns per bit)
+
+Cache write path (winner at cache-sized writes): avx512_512bit (607.282 Gbit/s)
+Saved: /workspace/quick-bit/results/benchmark.json

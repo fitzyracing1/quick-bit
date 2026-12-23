@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+quickbit_bench
+libquickbit.so
+demo-cache/
+results/*.tmp

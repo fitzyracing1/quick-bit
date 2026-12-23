@@ -1,0 +1,85 @@
+{
+  "case1": {
+    "fast_finished": false,
+    "recovery": {
+      "task": "quick-bit-demo-1",
+      "finished": true,
+      "result": "929453627152",
+      "path": "recovery",
+      "fast_steps": 40,
+      "recovery_steps": 29,
+      "cache_records_scanned": 41,
+      "resumed_from": "929453",
+      "best_progress": 1.0,
+      "reason": "fast path did not finish",
+      "log": [
+        "fast path stuck at '929453' after 40 steps",
+        "fast path stopped at '929453' (progress 0.50)",
+        "recovery scanned 41 cached records, 34 known dead ends; resuming from '929453'",
+        "recovery finished after 29 slow steps"
+      ]
+    },
+    "secret": "929453627152",
+    "correct": true
+  },
+  "case2": {
+    "task": "quick-bit-demo-2",
+    "finished": false,
+    "result": null,
+    "path": "recovery",
+    "fast_steps": 40,
+    "recovery_steps": 5,
+    "cache_records_scanned": 41,
+    "resumed_from": "732200172",
+    "best_progress": 0.75,
+    "reason": "recovery budget exhausted before finishing",
+    "log": [
+      "fast path stuck at '732200172' after 40 steps",
+      "fast path stopped at '732200172' (progress 0.75)",
+      "recovery scanned 41 cached records, 31 known dead ends; resuming from '732200172'",
+      "recovery did NOT finish: recovery budget exhausted before finishing (5 slow steps)"
+    ]
+  },
+  "case3": {
+    "task": "quick-bit-demo-3",
+    "finished": true,
+    "result": "062619",
+    "path": "fast",
+    "fast_steps": 30,
+    "recovery_steps": 0,
+    "cache_records_scanned": 0,
+    "resumed_from": null,
+    "best_progress": 1.0,
+    "reason": "",
+    "log": [
+      "fast path finished the task"
+    ]
+  },
+  "restart": {
+    "records_reloaded": 142,
+    "records_before_close": 142,
+    "case1_after_restart": {
+      "task": "quick-bit-demo-1",
+      "finished": true,
+      "result": "929453627152",
+      "path": "cache-hit",
+      "fast_steps": 0,
+      "recovery_steps": 0,
+      "cache_records_scanned": 0,
+      "resumed_from": null,
+      "best_progress": 1.0,
+      "reason": "",
+      "log": [
+        "fast lookup: finished result already in cache"
+      ]
+    },
+    "lookup_us": 6.594986189156771
+  },
+  "compact": {
+    "method": "avx512_512bit",
+    "bytes": 30218,
+    "bits": 241744,
+    "seconds": 0.000598034996073693,
+    "records": 142
+  }
+}

@@ -1,0 +1,39 @@
+Quick bit demo: deterministic local lock solver, no API key or network
+
+cache write method: avx512_512bit
+
+Case 1: task 'quick-bit-demo-1', 12-symbol lock, fast budget 40 steps
+-- fast attempt
+   fast path stuck at '929453' after 40 steps
+   fast path stopped at '929453' (progress 0.50)
+   finished=False path=fast result=None fast_steps=40 recovery_steps=0 best_progress=0.50 reason='fast path did not finish'
+-- system bot recovery
+   fast path stuck at '929453' after 40 steps
+   fast path stopped at '929453' (progress 0.50)
+   recovery scanned 41 cached records, 34 known dead ends; resuming from '929453'
+   recovery finished after 29 slow steps
+   finished=True path=recovery result='929453627152' fast_steps=40 recovery_steps=29 best_progress=1.00
+   matches secret: True
+
+Case 2: task 'quick-bit-demo-2', fast budget 40, recovery budget only 5
+-- fast + recovery with small budget
+   fast path stuck at '732200172' after 40 steps
+   fast path stopped at '732200172' (progress 0.75)
+   recovery scanned 41 cached records, 31 known dead ends; resuming from '732200172'
+   recovery did NOT finish: recovery budget exhausted before finishing (5 slow steps)
+   finished=False path=recovery result=None fast_steps=40 recovery_steps=5 best_progress=0.75 reason='recovery budget exhausted before finishing'
+
+Case 3: task 'quick-bit-demo-3', 6-symbol lock, fast budget 200
+-- fast attempt
+   fast path finished the task
+   finished=True path=fast result='062619' fast_steps=30 recovery_steps=0 best_progress=1.00
+
+Compacted cache through avx512_512bit: 142 records, 30,217 bytes (241,736 bits) in 0.687 ms
+
+Restart: reloaded 142 records from disk (corrupt lines skipped: 0)
+-- case 1 task after restart
+   fast lookup: finished result already in cache
+   finished=True path=cache-hit result='929453627152' fast_steps=0 recovery_steps=0 best_progress=1.00
+   lookup took 5.8 us
+
+Saved: /workspace/quick-bit/results/demo.json

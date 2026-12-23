@@ -1,0 +1,562 @@
+{
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "avx2": true,
+  "avx512f": true,
+  "sizes": [
+    {
+      "size_label": "cache_record_4KiB",
+      "bytes": 4096,
+      "bits": 32768,
+      "reps": 31,
+      "methods": [
+        {
+          "method": "bit_rmw_1bit",
+          "median_s": 4.02799924e-05,
+          "best_s": 4.0215964e-05,
+          "mean_s": 4.06747699e-05,
+          "bits_per_s_median": 813506000.0,
+          "bits_per_s_best": 814801000.0,
+          "ns_per_bit_median": 1.22925,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "word64_packed",
+          "median_s": 1.95985194e-07,
+          "best_s": 1.94006134e-07,
+          "mean_s": 1.98640215e-07,
+          "bits_per_s_median": 167196000000.0,
+          "bits_per_s_best": 168902000000.0,
+          "ns_per_bit_median": 0.00598099,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_256bit",
+          "median_s": 6.80447556e-08,
+          "best_s": 6.69970177e-08,
+          "mean_s": 7.08312127e-08,
+          "bits_per_s_median": 481565000000.0,
+          "bits_per_s_best": 489096000000.0,
+          "ns_per_bit_median": 0.00207656,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_512bit",
+          "median_s": 5.39585017e-08,
+          "best_s": 5.29689714e-08,
+          "mean_s": 5.49686862e-08,
+          "bits_per_s_median": 607282000000.0,
+          "bits_per_s_best": 618626000000.0,
+          "ns_per_bit_median": 0.00164668,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_nontemporal",
+          "median_s": 9.96049494e-07,
+          "best_s": 8.32020305e-07,
+          "mean_s": 9.70000626e-07,
+          "bits_per_s_median": 32898000000.0,
+          "bits_per_s_best": 39383700000.0,
+          "ns_per_bit_median": 0.030397,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_nontemporal",
+          "median_s": 1.16502633e-06,
+          "best_s": 1.00000761e-06,
+          "mean_s": 1.14083823e-06,
+          "bits_per_s_median": 28126400000.0,
+          "bits_per_s_best": 32767800000.0,
+          "ns_per_bit_median": 0.0355538,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "libc_memcpy",
+          "median_s": 6.10016286e-08,
+          "best_s": 5.99538907e-08,
+          "mean_s": 6.30933491e-08,
+          "bits_per_s_median": 537166000000.0,
+          "bits_per_s_best": 546553000000.0,
+          "ns_per_bit_median": 0.00186162,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "rep_movsb",
+          "median_s": 5.80330379e-08,
+          "best_s": 5.69853e-08,
+          "mean_s": 5.86395242e-08,
+          "bits_per_s_median": 564644000000.0,
+          "bits_per_s_best": 575025000000.0,
+          "ns_per_bit_median": 0.00177103,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "pack_unpacked_bits",
+          "median_s": 7.7370205e-06,
+          "best_s": 7.73201464e-06,
+          "mean_s": 7.7377772e-06,
+          "bits_per_s_median": 4235220000.0,
+          "bits_per_s_best": 4237960000.0,
+          "ns_per_bit_median": 0.236115,
+          "verified": true,
+          "bad_bits": 0
+        }
+      ],
+      "fastest_by_median": "avx512_512bit",
+      "fastest_bits_per_s": 607282000000.0
+    },
+    {
+      "size_label": "L1_64KiB",
+      "bytes": 65536,
+      "bits": 524288,
+      "reps": 31,
+      "methods": [
+        {
+          "method": "bit_rmw_1bit",
+          "median_s": 0.000644416024,
+          "best_s": 0.000643995998,
+          "mean_s": 0.00069969722,
+          "bits_per_s_median": 813586000.0,
+          "bits_per_s_best": 814117000.0,
+          "ns_per_bit_median": 1.22913,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "word64_packed",
+          "median_s": 3.73902731e-06,
+          "best_s": 3.51300696e-06,
+          "mean_s": 3.73135328e-06,
+          "bits_per_s_median": 140220000000.0,
+          "bits_per_s_best": 149242000000.0,
+          "ns_per_bit_median": 0.00713163,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_256bit",
+          "median_s": 2.35700281e-06,
+          "best_s": 2.28802674e-06,
+          "mean_s": 2.36767922e-06,
+          "bits_per_s_median": 222438000000.0,
+          "bits_per_s_best": 229144000000.0,
+          "ns_per_bit_median": 0.00449563,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_512bit",
+          "median_s": 2.2079912e-06,
+          "best_s": 2.13697786e-06,
+          "mean_s": 2.20644588e-06,
+          "bits_per_s_median": 237450000000.0,
+          "bits_per_s_best": 245341000000.0,
+          "ns_per_bit_median": 0.00421141,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_nontemporal",
+          "median_s": 8.62398883e-06,
+          "best_s": 7.87200406e-06,
+          "mean_s": 8.55468229e-06,
+          "bits_per_s_median": 60794100000.0,
+          "bits_per_s_best": 66601600000.0,
+          "ns_per_bit_median": 0.016449,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_nontemporal",
+          "median_s": 8.41199653e-06,
+          "best_s": 7.87700992e-06,
+          "mean_s": 8.39707472e-06,
+          "bits_per_s_median": 62326200000.0,
+          "bits_per_s_best": 66559300000.0,
+          "ns_per_bit_median": 0.0160446,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "libc_memcpy",
+          "median_s": 2.23697862e-06,
+          "best_s": 2.14995816e-06,
+          "mean_s": 2.23609424e-06,
+          "bits_per_s_median": 234373000000.0,
+          "bits_per_s_best": 243860000000.0,
+          "ns_per_bit_median": 0.0042667,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "rep_movsb",
+          "median_s": 2.23203097e-06,
+          "best_s": 2.18499918e-06,
+          "mean_s": 2.23196712e-06,
+          "bits_per_s_median": 234893000000.0,
+          "bits_per_s_best": 239949000000.0,
+          "ns_per_bit_median": 0.00425726,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "pack_unpacked_bits",
+          "median_s": 0.000123092963,
+          "best_s": 0.000123072998,
+          "mean_s": 0.000123799679,
+          "bits_per_s_median": 4259280000.0,
+          "bits_per_s_best": 4259980000.0,
+          "ns_per_bit_median": 0.234781,
+          "verified": true,
+          "bad_bits": 0
+        }
+      ],
+      "fastest_by_median": "avx512_512bit",
+      "fastest_bits_per_s": 237450000000.0
+    },
+    {
+      "size_label": "L2_256KiB",
+      "bytes": 262144,
+      "bits": 2097152,
+      "reps": 15,
+      "methods": [
+        {
+          "method": "bit_rmw_1bit",
+          "median_s": 0.00259396801,
+          "best_s": 0.00257642701,
+          "mean_s": 0.00261211786,
+          "bits_per_s_median": 808473000.0,
+          "bits_per_s_best": 813977000.0,
+          "ns_per_bit_median": 1.2369,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "word64_packed",
+          "median_s": 1.05960062e-05,
+          "best_s": 1.05619547e-05,
+          "mean_s": 1.05966581e-05,
+          "bits_per_s_median": 197919000000.0,
+          "bits_per_s_best": 198557000000.0,
+          "ns_per_bit_median": 0.00505257,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_256bit",
+          "median_s": 7.04900594e-06,
+          "best_s": 6.93299808e-06,
+          "mean_s": 7.08066315e-06,
+          "bits_per_s_median": 297510000000.0,
+          "bits_per_s_best": 302488000000.0,
+          "ns_per_bit_median": 0.00336123,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_512bit",
+          "median_s": 6.91803871e-06,
+          "best_s": 6.74900366e-06,
+          "mean_s": 6.91253226e-06,
+          "bits_per_s_median": 303143000000.0,
+          "bits_per_s_best": 310735000000.0,
+          "ns_per_bit_median": 0.00329878,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_nontemporal",
+          "median_s": 3.21340049e-05,
+          "best_s": 3.16440128e-05,
+          "mean_s": 3.20966666e-05,
+          "bits_per_s_median": 65262700000.0,
+          "bits_per_s_best": 66273300000.0,
+          "ns_per_bit_median": 0.0153227,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_nontemporal",
+          "median_s": 3.17980302e-05,
+          "best_s": 3.15920333e-05,
+          "mean_s": 3.18060125e-05,
+          "bits_per_s_median": 65952300000.0,
+          "bits_per_s_best": 66382300000.0,
+          "ns_per_bit_median": 0.0151625,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "libc_memcpy",
+          "median_s": 6.77199569e-06,
+          "best_s": 6.67496352e-06,
+          "mean_s": 6.76440153e-06,
+          "bits_per_s_median": 309680000000.0,
+          "bits_per_s_best": 314182000000.0,
+          "ns_per_bit_median": 0.00322914,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "rep_movsb",
+          "median_s": 6.81099482e-06,
+          "best_s": 6.73899194e-06,
+          "mean_s": 6.80059505e-06,
+          "bits_per_s_median": 307907000000.0,
+          "bits_per_s_best": 311197000000.0,
+          "ns_per_bit_median": 0.00324774,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "pack_unpacked_bits",
+          "median_s": 0.000501882983,
+          "best_s": 0.000492257008,
+          "mean_s": 0.000499791407,
+          "bits_per_s_median": 4178570000.0,
+          "bits_per_s_best": 4260280000.0,
+          "ns_per_bit_median": 0.239316,
+          "verified": true,
+          "bad_bits": 0
+        }
+      ],
+      "fastest_by_median": "libc_memcpy",
+      "fastest_bits_per_s": 309680000000.0
+    },
+    {
+      "size_label": "L3_64MiB",
+      "bytes": 67108864,
+      "bits": 536870912,
+      "reps": 7,
+      "methods": [
+        {
+          "method": "bit_rmw_1bit",
+          "median_s": 0.694098128,
+          "best_s": 0.690982,
+          "mean_s": 0.694944549,
+          "bits_per_s_median": 773480000.0,
+          "bits_per_s_best": 776968000.0,
+          "ns_per_bit_median": 1.29286,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "word64_packed",
+          "median_s": 0.00482358102,
+          "best_s": 0.00480148901,
+          "mean_s": 0.00585830815,
+          "bits_per_s_median": 111301000000.0,
+          "bits_per_s_best": 111813000000.0,
+          "ns_per_bit_median": 0.00898462,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_256bit",
+          "median_s": 0.00475698401,
+          "best_s": 0.00475108804,
+          "mean_s": 0.00512323128,
+          "bits_per_s_median": 112860000000.0,
+          "bits_per_s_best": 113000000000.0,
+          "ns_per_bit_median": 0.00886057,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_512bit",
+          "median_s": 0.00474509003,
+          "best_s": 0.00472534401,
+          "mean_s": 0.00503950302,
+          "bits_per_s_median": 113142000000.0,
+          "bits_per_s_best": 113615000000.0,
+          "ns_per_bit_median": 0.00883842,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_nontemporal",
+          "median_s": 0.00415340497,
+          "best_s": 0.00403894199,
+          "mean_s": 0.00467043657,
+          "bits_per_s_median": 129260000000.0,
+          "bits_per_s_best": 132924000000.0,
+          "ns_per_bit_median": 0.00773632,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_nontemporal",
+          "median_s": 0.00447847997,
+          "best_s": 0.00416416,
+          "mean_s": 0.00497063943,
+          "bits_per_s_median": 119878000000.0,
+          "bits_per_s_best": 128927000000.0,
+          "ns_per_bit_median": 0.00834182,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "libc_memcpy",
+          "median_s": 0.00474048499,
+          "best_s": 0.00472710998,
+          "mean_s": 0.00497764286,
+          "bits_per_s_median": 113252000000.0,
+          "bits_per_s_best": 113573000000.0,
+          "ns_per_bit_median": 0.00882984,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "rep_movsb",
+          "median_s": 0.00479450397,
+          "best_s": 0.00475070503,
+          "mean_s": 0.00513301144,
+          "bits_per_s_median": 111976000000.0,
+          "bits_per_s_best": 113009000000.0,
+          "ns_per_bit_median": 0.00893046,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "pack_unpacked_bits",
+          "median_s": 0.148076547,
+          "best_s": 0.147935332,
+          "mean_s": 0.148425269,
+          "bits_per_s_median": 3625630000.0,
+          "bits_per_s_best": 3629090000.0,
+          "ns_per_bit_median": 0.275814,
+          "verified": true,
+          "bad_bits": 0
+        }
+      ],
+      "fastest_by_median": "avx2_nontemporal",
+      "fastest_bits_per_s": 129260000000.0
+    },
+    {
+      "size_label": "DRAM_512MiB",
+      "bytes": 536870912,
+      "bits": 4294967296,
+      "reps": 7,
+      "methods": [
+        {
+          "method": "bit_rmw_1bit",
+          "median_s": 5.55278001,
+          "best_s": 5.51475944,
+          "mean_s": 5.55207252,
+          "bits_per_s_median": 773481000.0,
+          "bits_per_s_best": 778813000.0,
+          "ns_per_bit_median": 1.29286,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "word64_packed",
+          "median_s": 0.083829736,
+          "best_s": 0.083444912,
+          "mean_s": 0.0838751396,
+          "bits_per_s_median": 51234400000.0,
+          "bits_per_s_best": 51470700000.0,
+          "ns_per_bit_median": 0.0195181,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_256bit",
+          "median_s": 0.065270085,
+          "best_s": 0.064796663,
+          "mean_s": 0.065436301,
+          "bits_per_s_median": 65803000000.0,
+          "bits_per_s_best": 66283800000.0,
+          "ns_per_bit_median": 0.0151969,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_512bit",
+          "median_s": 0.063309169,
+          "best_s": 0.063180863,
+          "mean_s": 0.0635113554,
+          "bits_per_s_median": 67841200000.0,
+          "bits_per_s_best": 67978900000.0,
+          "ns_per_bit_median": 0.0147403,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx2_nontemporal",
+          "median_s": 0.050926216,
+          "best_s": 0.050753377,
+          "mean_s": 0.0512049424,
+          "bits_per_s_median": 84337100000.0,
+          "bits_per_s_best": 84624300000.0,
+          "ns_per_bit_median": 0.0118572,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "avx512_nontemporal",
+          "median_s": 0.049212003,
+          "best_s": 0.048839175,
+          "mean_s": 0.0491813516,
+          "bits_per_s_median": 87274800000.0,
+          "bits_per_s_best": 87941000000.0,
+          "ns_per_bit_median": 0.0114581,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "libc_memcpy",
+          "median_s": 0.046717371,
+          "best_s": 0.044937276,
+          "mean_s": 0.0474367574,
+          "bits_per_s_median": 91935100000.0,
+          "bits_per_s_best": 95576900000.0,
+          "ns_per_bit_median": 0.0108772,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "rep_movsb",
+          "median_s": 0.06855798,
+          "best_s": 0.067155898,
+          "mean_s": 0.0681747853,
+          "bits_per_s_median": 62647200000.0,
+          "bits_per_s_best": 63955200000.0,
+          "ns_per_bit_median": 0.0159624,
+          "verified": true,
+          "bad_bits": 0
+        },
+        {
+          "method": "pack_unpacked_bits",
+          "median_s": 1.16136674,
+          "best_s": 1.15984303,
+          "mean_s": 1.1613273,
+          "bits_per_s_median": 3698200000.0,
+          "bits_per_s_best": 3703060000.0,
+          "ns_per_bit_median": 0.270402,
+          "verified": true,
+          "bad_bits": 0
+        }
+      ],
+      "fastest_by_median": "libc_memcpy",
+      "fastest_bits_per_s": 91935100000.0
+    }
+  ],
+  "latency": [
+    {
+      "single_bit_rmw_ns_per_write": 0.944824,
+      "iters": 20000000
+    },
+    {
+      "word64_store_ns_per_store": 0.635178,
+      "word64_store_ns_per_bit": 0.00992466
+    }
+  ]
+}
